@@ -21,6 +21,7 @@ TARGET_MODEL       = "qwen/qwen3-32b"
 MAX_CALLS_PER_USER = int(os.getenv("MAX_CALLS_PER_USER", "60"))  # Configurable
 
 VALID_TOKENS = ['iWin0_D9tl',
+                '6qvihc64zS',
 'zkr5bxNbcI',
 'GepIStyn3d',
 'aKQTfB1C3N',
